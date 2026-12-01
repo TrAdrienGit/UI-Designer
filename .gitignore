@@ -7,3 +7,8 @@ coverage/
 .DS_Store
 Thumbs.db
 .claude/
+
+# Secrets: never committed (only the empty .env.template is).
+.env
+.env.*
+!.env.template
